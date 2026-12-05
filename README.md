@@ -77,11 +77,11 @@ DEVELOPER TEAM 40
 
 Telegram Developer Channel:
 
-📢 https://t.me/DEVELOPER_TEAM_40_PYTHON
+📢 https://t.me/DIABLO_CODEX_BOT
 
 GitHub Repository:
 
-🔗 https://github.com/ekrambai40-byte/DT40_Guild_Glory_V3
+🔗 https://github.com/sa1834461-droid/DIABLO-GLORY.git
 
 ---
 
