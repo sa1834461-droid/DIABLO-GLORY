@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
-DT40 BR RANK GLORY — Non-Active & Fast Guest Account Generator
-Integrated from Guest Generator reference for DT40 Web System.
-Default: 4 accounts, DT40 prefix, Non-Active mode.
+diablo BR RANK GLORY — Non-Active & Fast Guest Account Generator
+Integrated from Guest Generator reference for diablo Web System.
+Default: 4 accounts, diablo prefix, Non-Active mode.
 """
 
 import hmac
@@ -68,9 +68,9 @@ class Config:
         "SAC": "es", "LK": "en", "VN": "vi", "BR": "pt", "NA": "en"
     }
 
-    BRAND = "DT40"
+    BRAND = "DIABLO"
     PASSWORD_PREFIX = "ᴅᴛ40"
-    NICK_PREFIX = "DT40"
+    NICK_PREFIX = "DIABLO"
 
 
 # Regional IP pools for authentic MajorLogin registration
@@ -252,8 +252,8 @@ def _save_device_entry(uid_key: str, device_id: str, client_ip: str, dev_tuple: 
             pass
 
 
-def generate_random_name(prefix: str = "DT40") -> str:
-    clean_pfx = (prefix or "DT40").strip().rstrip("_")
+def generate_random_name(prefix: str = "DIABLO") -> str:
+    clean_pfx = (prefix or "DIABLO").strip().rstrip("_")
     chars = string.ascii_uppercase + string.digits
     suffix = "".join(random.choices(chars, k=5))
     return f"{clean_pfx}_{suffix}"
@@ -676,7 +676,7 @@ class AccountGenerator:
     def create_one(
         cls,
         region: str = "BD",
-        prefix: str = "DT40",
+        prefix: str = "DIABLO",
         session: Optional[requests.Session] = None,
         custom_password: Optional[str] = None,
         output_filename: Optional[str] = None,
@@ -915,12 +915,12 @@ class AccountGenerator:
         cls,
         count: int = 4,
         region: str = "BD",
-        prefix: str = "DT40",
+        prefix: str = "DIABLO",
         active_mode: bool = True,
         callback=None,
     ) -> List[Dict[str, Any]]:
         """
-        Generate multiple accounts concurrently (Default: 4 accounts, DT40 prefix, Active mode).
+        Generate multiple accounts concurrently (Default: 4 accounts, DIABLO prefix, Active mode).
         """
         results: List[Dict[str, Any]] = []
         cb_lock = threading.Lock()
@@ -931,7 +931,7 @@ class AccountGenerator:
                     callback(msg)
 
         mode_label = "Active" if active_mode else "Non-Active"
-        _emit(f"Initializing DT40 {mode_label} Guest Generation ({count} accounts, Region: {region})...")
+        _emit(f"Initializing DIABLO {mode_label} Guest Generation ({count} accounts, Region: {region})...")
 
         def _worker(idx: int) -> Optional[Dict[str, Any]]:
             _emit(f"[Account {idx}/{count}] Generating guest credentials ({prefix}_)...")
@@ -957,17 +957,17 @@ class AccountGenerator:
                 except Exception:
                     pass
 
-        _emit(f"Generated {len(results)}/{count} DT40 accounts successfully.")
+        _emit(f"Generated {len(results)}/{count} DIABLO accounts successfully.")
         return results
 
 
 if __name__ == "__main__":
     print("=" * 60)
-    print("  DT40 BR RANK GLORY — GUEST ACCOUNT GENERATOR")
+    print("  DIABLO BR RANK GLORY — GUEST ACCOUNT GENERATOR")
     print("=" * 60)
     def _print_cb(msg):
         print(f"[*] {msg}")
-    res = AccountGenerator.generate_batch(count=4, region="BD", prefix="DT40", callback=_print_cb)
+    res = AccountGenerator.generate_batch(count=4, region="BD", prefix="DIABLO", callback=_print_cb)
     print(f"\nCompleted! Generated {len(res)} accounts.")
     for r in res:
         print(f"UID: {r['uid']} | Password: {r['password']} | Name: {r['name']}")
