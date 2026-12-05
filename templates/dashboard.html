@@ -729,6 +729,20 @@ input,select,textarea{min-width:0;max-width:100%}
  .gc-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 
+
+/* Railway/mobile scroll fix: keep the document as the vertical scroll container */
+html{height:auto!important;min-height:100%!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:auto!important;scroll-behavior:auto!important}
+body{height:auto!important;min-height:100vh!important;min-height:100dvh!important;max-height:none!important;overflow-x:hidden!important;overflow-y:visible!important;position:relative!important;touch-action:pan-y!important;overscroll-behavior-y:auto!important;-webkit-overflow-scrolling:touch!important;padding-bottom:calc(96px + env(safe-area-inset-bottom))!important}
+body>*{max-height:none}
+.shell{height:auto!important;min-height:0!important;overflow:visible!important;padding-bottom:calc(110px + env(safe-area-inset-bottom))!important}
+.topbar{z-index:100}
+.nav{position:fixed!important;bottom:0!important;left:0!important;right:0!important;z-index:999!important}
+@media(max-width:768px){
+ html,body{overflow-y:auto!important;touch-action:pan-y!important}
+ body{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
+ .shell{padding-bottom:calc(120px + env(safe-area-inset-bottom))!important}
+}
+
 </style>
 </head>
 <body>
