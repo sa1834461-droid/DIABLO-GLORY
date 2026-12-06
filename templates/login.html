@@ -125,6 +125,96 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
   .foot{margin-top:19px;padding-top:14px;font-size:9px;letter-spacing:1.15px}
 }
 </style>
+
+<style id="diablo-blue-rgb-theme">
+/* UI-only theme refresh: midnight blue with subtle RGB lighting */
+:root{
+  --bg:#06101f; --card:#0c1b31; --panel:#0b1a2d;
+  --line:rgba(91,157,255,.17); --line2:rgba(91,157,255,.30);
+  --gold:#58c7ff; --gold2:#8b7cff; --violet:#8b7cff; --pink:#e16bff;
+  --green:#49e6c1; --red:#ff718f;
+  --text:#edf5ff; --dim:#9db4d2; --muted:#6e86a7;
+}
+html,body{
+  background-color:#06101f !important;
+  color:#edf5ff;
+}
+body{
+  background-image:
+    radial-gradient(ellipse 70% 45% at 8% 0%,rgba(0,145,255,.17),transparent 62%),
+    radial-gradient(ellipse 55% 42% at 96% 12%,rgba(145,65,255,.13),transparent 62%),
+    radial-gradient(ellipse 55% 45% at 75% 100%,rgba(0,230,210,.09),transparent 65%),
+    linear-gradient(145deg,#050d1a,#091a31 55%,#06101f) !important;
+  background-attachment:fixed;
+}
+.topbar,.top,.admin-nav,.avatar-menu{
+  background-color:rgba(8,22,42,.92) !important;
+  border-color:rgba(91,157,255,.20) !important;
+}
+.card,.panel,.stat,.stat-box,.login-card,.dialog,.account,.guild-card,
+.gi-card,.row,.buy-banner,.card-body,.chart-svg-box{
+  background-color:#0c1b31 !important;
+  border-color:rgba(91,157,255,.20) !important;
+  box-shadow:0 12px 34px rgba(0,0,0,.28),0 0 22px rgba(0,145,255,.045);
+}
+input,select,textarea,.search,.lg-field input,.field input,.field select{
+  background-color:#071426 !important;
+  color:#edf5ff !important;
+  border-color:rgba(91,157,255,.27) !important;
+}
+input:focus,select:focus,textarea:focus{
+  border-color:#58c7ff !important;
+  box-shadow:0 0 0 3px rgba(0,145,255,.13),0 0 18px rgba(0,145,255,.10) !important;
+}
+button,.btn,.lg-btn,.launch-btn,.btn-act,.btn-squad,.copy{
+  transition:filter .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+.btn-gold,.btn-violet,.lg-btn,.launch-btn,.btn.primary,.tab.active{
+  color:#fff !important;
+  background:linear-gradient(110deg,#087dce,#635bdf 58%,#a34ee8) !important;
+  border-color:rgba(119,174,255,.42) !important;
+  box-shadow:0 7px 24px rgba(0,145,255,.20),0 0 18px rgba(145,65,255,.12) !important;
+}
+.tb-ic,.tb-logo,.logo-box,.lg-ic,.card-ic,.bb-ic{
+  background:linear-gradient(135deg,#087dce,#635bdf 58%,#a34ee8) !important;
+  color:#fff !important;
+  box-shadow:0 0 22px rgba(0,145,255,.24),0 0 30px rgba(145,65,255,.12) !important;
+}
+a:hover,.copy:hover,.admin-nav a:hover,.admin-nav a.active{
+  color:#72d5ff !important;
+}
+.admin-nav a:hover,.admin-nav a.active,.ftab.active{
+  background:rgba(0,145,255,.13) !important;
+  border-color:rgba(91,157,255,.30) !important;
+}
+.stat .value,.stat-box .val,.row-code,.gc-name,.gi-id,.acc-sub,
+.cost-line .r,.bb-sub b,.gc-stat .v.gold{
+  color:#67d3ff !important;
+}
+.card-ic,.lg-field i,.field label,.stat .label{
+  color:#91aef0 !important;
+}
+.notice,.info,.buy-banner{
+  background:rgba(0,145,255,.075) !important;
+  border-color:rgba(91,157,255,.22) !important;
+  color:#b9d8f5 !important;
+}
+.btn:hover,.lg-btn:hover,.launch-btn:hover,.btn-act:hover{
+  filter:brightness(1.13);
+  box-shadow:0 9px 28px rgba(0,145,255,.24),0 0 20px rgba(145,65,255,.15) !important;
+}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:#071426}
+::-webkit-scrollbar-thumb{background:linear-gradient(#087dce,#635bdf);border-radius:20px}
+@media(prefers-reduced-motion:no-preference){
+  .card,.panel,.stat,.stat-box{transition:border-color .2s ease,box-shadow .2s ease}
+  .card:hover,.panel:hover,.stat:hover,.stat-box:hover{
+    border-color:rgba(91,157,255,.36) !important;
+    box-shadow:0 14px 36px rgba(0,0,0,.30),0 0 24px rgba(0,145,255,.08);
+  }
+}
+</style>
+
 </head>
 <body>
 <div class="card">
